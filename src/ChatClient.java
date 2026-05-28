@@ -5,7 +5,7 @@ import java.net.*;
  * ChatClient connects to a chat server and provides a simple text‑based user interface.
  * It sends user input to the server and displays any messages received from other clients.
  *
- * @author Your Name Here   (replace with your actual name)
+ * @author Owden Magnusen
  */
 public class ChatClient {
 
